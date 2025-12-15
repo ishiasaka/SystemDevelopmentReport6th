@@ -1,4 +1,4 @@
-from typing import Annotated, Any, Optional
+from typing import Any, Optional
 
 class Record:
 

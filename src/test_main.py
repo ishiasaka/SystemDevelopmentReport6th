@@ -1,5 +1,4 @@
 from pytest_mock import MockerFixture
-from src.db.db import SimpleDB
 from src.db.record import Record as DBRecord
 from src.models.record import Record
 from fastapi import HTTPException
