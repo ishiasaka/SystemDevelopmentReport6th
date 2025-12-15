@@ -2,7 +2,7 @@
 ## Prepare
 ```bash
 # python=3.14.2
-pip install -r requirement.txt
+pip install -r requirements.txt
 ```
 
 ## Run API
